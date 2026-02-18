@@ -1,0 +1,33 @@
+﻿@model IEnumerable<UPP.Models.Author>
+
+<h2>Clients</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>IdAutor</th>
+            <th>Name</th>
+            <th>Login</th>
+            <th>Password</th>
+            <th>Birthdate</th>
+            <th>Expirience</th>
+            <th>Email</th>
+            <th>PhoneNumber</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+        {
+            <tr>
+                <td>@item.AuthorID</td>
+                <td>@item.AuthorName</td>
+                <td>@item.Login</td>
+                <td>@item.Password</td>
+                <td>@item.BirthDate.ToString()</td>
+                <td>@item.Experience</td>
+                <td>@item.MailAddress</td>
+                <td>@item.PhoneNumber</td>
+            </tr>
+        }
+    </tbody>
+</table>
